@@ -3,19 +3,25 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
-    "expo": "~56.0.11",
-    "expo-status-bar": "~56.0.4",
-    "react": "19.2.3",
-    "react-native": "0.85.3"
+    "@typegpu/react": "^0.11.1",
+    "babel-preset-expo": "~55.0.8",
+    "expo": "~55.0.26",
+    "expo-status-bar": "~55.0.6",
+    "react": "19.2.0",
+    "react-native": "0.83.6",
+    "react-native-wgpu": "^0.5.15",
+    "typegpu": "^0.11.8"
   },
   "devDependencies": {
-    "@types/react": "~19.2.2",
-    "typescript": "~6.0.3"
+    "@types/react": "~19.2.10",
+    "@webgpu/types": "^0.1.70",
+    "typescript": "~5.9.2",
+    "unplugin-typegpu": "^0.11.5"
   },
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web"
   },
   "private": true
