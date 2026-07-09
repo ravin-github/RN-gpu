@@ -8,7 +8,10 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.karan.antrepriz.MyApp"
+      "bundleIdentifier": "com.karan.antrepriz.MyApp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Calorie Snap needs the camera to scan your food."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -22,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-image"
+    ]
   }
 }

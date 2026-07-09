@@ -1,0 +1,9 @@
+{
+  "name": "subject-lift",
+  "version": "1.0.0",
+  "description": "On-device food/subject extraction via Apple Vision",
+  "main": "index.ts",
+  "license": "MIT",
+  "author": "MyApp <noreply@myapp.local>",
+  "homepage": "https://github.com/myapp/subject-lift#readme"
+}

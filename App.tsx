@@ -1,19 +1,15 @@
-import { StyleSheet, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
-import { Puzzle3D } from './src/typegpu/Puzzle3D';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { PicoCamScreen } from './src/calorie-snap/screens/PicoCamScreen';
 
 export default function App() {
   return (
-    <View style={styles.screen}>
-      <StatusBar style="light" />
-      <Puzzle3D />
-    </View>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <SafeAreaProvider>
+        <StatusBar style="light" hidden />
+        <PicoCamScreen />
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }
-
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-    backgroundColor: '#0b0b16',
-  },
-});
