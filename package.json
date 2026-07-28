@@ -11,11 +11,15 @@
     "@typegpu/react": "^0.11.1",
     "babel-preset-expo": "~55.0.8",
     "expo": "~55.0.26",
+    "expo-asset": "~55.0.17",
     "expo-blur": "~55.0.14",
+    "expo-gl": "~55.0.15",
     "expo-haptics": "~55.0.14",
     "expo-image": "~55.0.11",
     "expo-linear-gradient": "~55.0.14",
+    "expo-sensors": "~55.0.16",
     "expo-status-bar": "~55.0.6",
+    "expo-three": "^8.0.0",
     "react": "19.2.0",
     "react-native": "0.83.6",
     "react-native-gesture-handler": "~2.30.0",
@@ -28,10 +32,12 @@
     "react-native-vision-camera": "^5.0.11",
     "react-native-wgpu": "^0.5.15",
     "react-native-worklets": "0.9.1",
+    "three": "^0.166.0",
     "typegpu": "^0.11.8"
   },
   "devDependencies": {
     "@types/react": "~19.2.10",
+    "@types/three": "^0.185.1",
     "@webgpu/types": "^0.1.70",
     "typescript": "~5.9.2",
     "unplugin-typegpu": "^0.11.5"

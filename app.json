@@ -10,7 +10,8 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.karan.antrepriz.MyApp",
       "infoPlist": {
-        "NSCameraUsageDescription": "Calorie Snap needs the camera to scan your food."
+        "NSCameraUsageDescription": "Calorie Snap needs the camera to scan your food.",
+        "NSMotionUsageDescription": "Tunnel Runner uses motion data to steer your ship by tilting the device."
       }
     },
     "android": {
@@ -27,7 +28,13 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "expo-image"
+      "expo-image",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Tunnel Runner uses motion data to steer your ship by tilting the device."
+        }
+      ]
     ]
   }
 }
